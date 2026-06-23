@@ -8,18 +8,18 @@
 <meta name="keywords" content="Commercial Cleaning, Janitorial Services, Office Cleaning, Floor Care, Raleigh, Durham, Goldsboro, Kinston, Smithfield, North Carolina">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0B2233; --navy:#103E63; --blue:#1573A8; --cyan:#16B9C2; --cyan-d:#0E9aa6;
-    --mint:#E7F6F7; --paper:#F5F9FB; --line:#DCE7EE; --muted:#5C6F7C; --white:#fff;
+    --ink:#16241F; --navy:#0F6B45; --blue:#0F7B53; --cyan:#23B27C; --cyan-d:#13895C;
+    --mint:#E7F6EE; --paper:#F5FAF7; --line:#DDEAE2; --muted:#5E6F68; --white:#fff;
     --maxw:1180px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{animation:none!important;transition:none!important}}
   body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
-  h1,h2,h3,.brand{font-family:'Sora',sans-serif;line-height:1.1;letter-spacing:-.02em}
+  h1,h2,h3,.brand{font-family:'Poppins',sans-serif;line-height:1.1;letter-spacing:-.02em}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
   .eyebrow{font-family:'Inter';font-weight:600;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan-d)}
@@ -33,20 +33,21 @@
   /* Header */
   header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:1rem}
-  .logo{display:flex;align-items:center;gap:12px}
-  .logo svg{height:46px;width:auto;display:block}
-  .logo-txt b{font-family:'Sora';font-weight:700;font-size:1.12rem;color:var(--ink);display:block;line-height:1}
-  .logo-txt span{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan-d);font-weight:600}
+  .logo{display:flex;align-items:center;gap:12px;flex-shrink:0;min-width:0}
+  .logo svg{height:46px;width:auto;display:block;flex-shrink:0}
+  .logo-txt b{font-family:'Poppins';font-weight:700;font-size:1.12rem;color:var(--ink);display:block;line-height:1;white-space:nowrap}
+  .logo-txt span{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan-d);font-weight:600;white-space:nowrap;display:block;margin-top:3px}
+  .menu-only{display:none}
   nav.links{display:flex;gap:1.7rem;align-items:center}
   nav.links a{font-weight:500;font-size:.95rem;color:var(--navy);transition:color .15s}
   nav.links a:hover{color:var(--cyan-d)}
   .nav-cta{display:flex;align-items:center;gap:1rem}
-  .nav-phone{font-weight:700;color:var(--navy);font-family:'Sora';font-size:1rem;white-space:nowrap}
+  .nav-phone{font-weight:700;color:var(--navy);font-family:'Poppins';font-size:1rem;white-space:nowrap}
   .menu-btn{display:none;background:none;border:none;cursor:pointer;padding:8px}
   .menu-btn span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px;transition:.25s}
 
   /* Hero */
-  .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0B2233 0%,#0F3A5C 55%,#155b86 100%);color:#fff}
+  .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0A3B2A 0%,#0F6B45 55%,#1B9E68 100%);color:#fff}
   .hero .wrap{position:relative;z-index:2;padding:96px 24px 110px}
   .skyline{position:absolute;inset:0;z-index:1;opacity:.16}
   .shine{position:absolute;top:0;left:-40%;width:35%;height:100%;z-index:1;
@@ -54,15 +55,15 @@
     transform:skewX(-18deg);animation:sweep 4.5s ease-in-out 1.2s infinite}
   @keyframes sweep{0%{left:-40%}55%{left:130%}100%{left:130%}}
   .hero h1{font-size:clamp(2.2rem,5vw,3.7rem);font-weight:800;max-width:16ch;margin:.6rem 0 1.1rem}
-  .hero h1 em{font-style:normal;color:#7fe3ec}
-  .hero p.lead{font-size:1.18rem;color:#cfe2ee;max-width:54ch;margin-bottom:2rem}
+  .hero h1 em{font-style:normal;color:#8FE6B8}
+  .hero p.lead{font-size:1.18rem;color:#cfe9db;max-width:54ch;margin-bottom:2rem}
   .hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
   .hero .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.3)}
   .hero .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
   .trust{display:flex;flex-wrap:wrap;gap:1.4rem 2.4rem;margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,.16)}
-  .trust div{display:flex;align-items:center;gap:.6rem;font-size:.95rem;color:#dcebf3;font-weight:500}
-  .trust b{font-family:'Sora';font-size:1.5rem;color:#fff;font-weight:700}
-  .spark{color:#7fe3ec;flex-shrink:0}
+  .trust div{display:flex;align-items:center;gap:.6rem;font-size:.95rem;color:#d6ece0;font-weight:500}
+  .trust b{font-family:'Poppins';font-size:1.5rem;color:#fff;font-weight:700}
+  .spark{color:#8FE6B8;flex-shrink:0}
 
   /* Sections */
   section{padding:84px 0}
@@ -74,7 +75,7 @@
   /* Services */
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
   .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:2rem 1.7rem;transition:transform .2s,box-shadow .2s,border-color .2s}
-  .card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(11,34,51,.09);border-color:#c5dce6}
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(11,34,51,.09);border-color:#C5E2D2}
   .card .ic{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;background:var(--mint);color:var(--cyan-d);margin-bottom:1.1rem}
   .card h3{font-size:1.18rem;font-weight:600;margin-bottom:.5rem}
   .card p{color:var(--muted);font-size:.96rem}
@@ -84,13 +85,13 @@
   .why ul{list-style:none;display:grid;gap:1.3rem;margin-top:1.5rem}
   .why li{display:flex;gap:1rem}
   .why li .chk{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:linear-gradient(120deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;font-size:.8rem}
-  .why li b{font-family:'Sora';font-weight:600;display:block;margin-bottom:.1rem}
+  .why li b{font-family:'Poppins';font-weight:600;display:block;margin-bottom:.1rem}
   .why li span{color:var(--muted);font-size:.95rem}
-  .why-card{background:linear-gradient(160deg,#0F3A5C,#155b86);border-radius:24px;padding:2.8rem;color:#fff}
-  .why-card .big{font-family:'Sora';font-size:3.4rem;font-weight:800;line-height:1}
-  .why-card .big span{color:#7fe3ec}
+  .why-card{background:linear-gradient(160deg,#0F6B45,#1B9E68);border-radius:24px;padding:2.8rem;color:#fff}
+  .why-card .big{font-family:'Poppins';font-size:3.4rem;font-weight:800;line-height:1}
+  .why-card .big span{color:#8FE6B8}
   .why-card hr{border:none;border-top:1px solid rgba(255,255,255,.18);margin:1.6rem 0}
-  .why-card p{color:#cfe2ee}
+  .why-card p{color:#cfe9db}
 
   /* Industries chips */
   .chips{display:flex;flex-wrap:wrap;gap:.8rem}
@@ -102,7 +103,7 @@
   .cities{columns:2;column-gap:2rem}
   .cities span{display:block;padding:.45rem 0;color:var(--navy);font-weight:500;border-bottom:1px solid var(--line)}
   .radius-note{background:var(--mint);border-radius:18px;padding:2.2rem;color:var(--ink)}
-  .radius-note .num{font-family:'Sora';font-size:3rem;font-weight:800;color:var(--cyan-d);line-height:1}
+  .radius-note .num{font-family:'Poppins';font-size:3rem;font-weight:800;color:var(--cyan-d);line-height:1}
 
   /* Contact */
   .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:3.5rem}
@@ -110,7 +111,7 @@
   .contact .info a{color:var(--navy);font-weight:600}
   .info-row{display:flex;gap:1rem;align-items:flex-start;margin:1.6rem 0}
   .info-row .ic{width:44px;height:44px;border-radius:11px;background:var(--mint);color:var(--cyan-d);display:grid;place-items:center;flex-shrink:0}
-  .info-row b{font-family:'Sora';display:block;color:var(--ink)}
+  .info-row b{font-family:'Poppins';display:block;color:var(--ink)}
   form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:2.2rem}
   .field{margin-bottom:1.1rem}
   label{display:block;font-weight:600;font-size:.88rem;margin-bottom:.4rem;color:var(--navy)}
@@ -120,29 +121,40 @@
   form .btn-primary{width:100%;justify-content:center;margin-top:.4rem}
 
   /* Footer */
-  footer{background:var(--ink);color:#b9cdd8;padding:64px 0 32px}
+  footer{background:var(--ink);color:#b9d2c5;padding:64px 0 32px}
   .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;margin-bottom:3rem}
-  footer h4{font-family:'Sora';color:#fff;font-size:1rem;margin-bottom:1rem;font-weight:600}
-  footer a{color:#b9cdd8;display:block;padding:.25rem 0;font-size:.94rem}
-  footer a:hover{color:#7fe3ec}
+  footer h4{font-family:'Poppins';color:#fff;font-size:1rem;margin-bottom:1rem;font-weight:600}
+  footer a{color:#b9d2c5;display:block;padding:.25rem 0;font-size:.94rem}
+  footer a:hover{color:#8FE6B8}
   .foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:1rem}
   .foot-logo svg{height:40px}
-  .foot-logo b{font-family:'Sora';color:#fff;font-size:1.05rem}
-  .copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:1.6rem;font-size:.85rem;color:#7d93a0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+  .foot-logo b{font-family:'Poppins';color:#fff;font-size:1.05rem}
+  .copyright{border-top:1px solid rgba(255,255,255,.12);padding-top:1.6rem;font-size:.85rem;color:#7d9a8a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+  .copyright a{color:#8FE6B8;font-weight:600}
+  .copyright a:hover{color:#fff;text-decoration:underline}
 
   @media (max-width:900px){
     nav.links,.nav-phone{display:none}
+    .nav-cta .btn-primary{display:none}
     .menu-btn{display:block}
     .grid{grid-template-columns:1fr 1fr}
     .why,.area,.contact{grid-template-columns:1fr;gap:2.2rem}
     .fgrid{grid-template-columns:1fr 1fr}
-    nav.links.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;background:#fff;padding:1.4rem 24px;border-bottom:1px solid var(--line);gap:1rem}
+    nav.links.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;background:#fff;padding:1.4rem 24px;border-bottom:1px solid var(--line);gap:1.1rem;box-shadow:0 14px 30px rgba(11,34,51,.08)}
+    nav.links.open .menu-only{display:block}
+    nav.links.open .menu-cta{background:linear-gradient(120deg,var(--blue),var(--cyan));color:#fff;text-align:center;padding:.8rem;border-radius:999px;font-weight:600;margin-top:.3rem}
   }
   @media (max-width:560px){
     .grid{grid-template-columns:1fr}
     .row2,.cities{grid-template-columns:1fr;columns:1}
     .fgrid{grid-template-columns:1fr}
     .hero .wrap{padding:64px 24px 80px}
+    .logo svg{height:40px}
+    .logo-txt b{font-size:1rem}
+    .logo-txt span{font-size:.56rem;letter-spacing:.18em}
+  }
+  @media (max-width:360px){
+    .logo-txt span{display:none}
   }
 </style>
 </head>
@@ -151,16 +163,15 @@
 <!-- inline logo mark reused -->
 <svg width="0" height="0" style="position:absolute"><defs>
   <linearGradient id="mk" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0E5FA6"/><stop offset=".55" stop-color="#1391B8"/><stop offset="1" stop-color="#16B9C2"/>
+    <stop offset="0" stop-color="#0F7B53"/><stop offset=".55" stop-color="#1C9E6B"/><stop offset="1" stop-color="#23B27C"/>
   </linearGradient></defs></svg>
 
 <header>
   <div class="wrap nav">
     <a class="logo" href="#top" aria-label="Reggie's Reliable Cleaning Service home">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="url(#mk)"/>
-        <g fill="#fff"><rect x="27" y="34" width="21" height="44" rx="2.5"/><rect x="51" y="48" width="20" height="30" rx="2.5"/></g>
-        <g fill="#0E5FA6"><rect x="31" y="40" width="4.5" height="4.5"/><rect x="40" y="40" width="4.5" height="4.5"/><rect x="31" y="49" width="4.5" height="4.5"/><rect x="40" y="49" width="4.5" height="4.5"/><rect x="31" y="58" width="4.5" height="4.5"/><rect x="40" y="58" width="4.5" height="4.5"/><rect x="55" y="55" width="4" height="4"/><rect x="63" y="55" width="4" height="4"/><rect x="55" y="64" width="4" height="4"/><rect x="63" y="64" width="4" height="4"/></g>
-        <path d="M74 22 L77 33 L88 36 L77 39 L74 50 L71 39 L60 36 L71 33 Z" fill="#fff"/>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="url(#mk)"/><circle cx="50" cy="50" r="48" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".3"/>
+        <text x="50" y="69" font-family="Poppins,sans-serif" font-weight="700" font-size="62" fill="#fff" text-anchor="middle">R</text>
+        <path d="M78 26 L81 35 L90 38 L81 41 L78 50 L75 41 L66 38 L75 35 Z" fill="#fff"/>
       </svg>
       <span class="logo-txt"><b>Reggie's Reliable</b><span>Commercial Cleaning</span></span>
     </a>
@@ -170,6 +181,8 @@
       <a href="#industries">Industries</a>
       <a href="#area">Service Area</a>
       <a href="#contact">Contact</a>
+      <a class="menu-only" href="tel:+19197042918">Call (919) 704-2918</a>
+      <a class="menu-only menu-cta" href="#contact">Free Walkthrough</a>
     </nav>
     <div class="nav-cta">
       <a class="nav-phone" href="tel:+19197042918">(919) 704-2918</a>
@@ -183,7 +196,7 @@
 <!-- HERO -->
 <section class="hero" style="padding:0">
   <svg class="skyline" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <g fill="none" stroke="#9fd9e6" stroke-width="2">
+    <g fill="none" stroke="#8FD9B8" stroke-width="2">
       <rect x="80" y="170" width="90" height="150"/><rect x="180" y="120" width="70" height="200"/>
       <rect x="260" y="200" width="60" height="120"/><rect x="340" y="100" width="80" height="220"/>
       <rect x="440" y="160" width="64" height="160"/><rect x="900" y="140" width="74" height="180"/>
@@ -193,7 +206,7 @@
   </svg>
   <div class="shine"></div>
   <div class="wrap">
-    <span class="eyebrow" style="color:#7fe3ec">Commercial Cleaning Contracts · Central & Eastern NC</span>
+    <span class="eyebrow" style="color:#8FE6B8">Commercial Cleaning Contracts · Central & Eastern NC</span>
     <h1>Reliable cleaning your business can <em>count on</em> — every shift, every time.</h1>
     <p class="lead">Reggie's Reliable Cleaning Service provides dependable janitorial and commercial cleaning contracts for offices, medical, retail, and facilities across the Raleigh region. We specialize in commercial work only — no residential.</p>
     <div class="hero-cta">
@@ -345,9 +358,9 @@
     <div class="fgrid">
       <div>
         <div class="foot-logo">
-          <svg viewBox="0 0 100 100" style="width:40px"><rect width="100" height="100" rx="22" fill="url(#mk)"/>
-            <g fill="#fff"><rect x="27" y="34" width="21" height="44" rx="2.5"/><rect x="51" y="48" width="20" height="30" rx="2.5"/></g>
-            <path d="M74 22 L77 33 L88 36 L77 39 L74 50 L71 39 L60 36 L71 33 Z" fill="#fff"/></svg>
+          <svg viewBox="0 0 100 100" style="width:40px"><circle cx="50" cy="50" r="48" fill="url(#mk)"/>
+            <text x="50" y="69" font-family="Poppins,sans-serif" font-weight="700" font-size="62" fill="#fff" text-anchor="middle">R</text>
+            <path d="M78 26 L81 35 L90 38 L81 41 L78 50 L75 41 L66 38 L75 35 Z" fill="#fff"/></svg>
           <b>Reggie's Reliable</b>
         </div>
         <p style="font-size:.92rem;max-width:34ch">Commercial cleaning contracts for businesses across central & eastern North Carolina. Reliable, consistent, contract-ready.</p>
@@ -360,11 +373,11 @@
         <h4>Contact</h4>
         <a href="tel:+19197042918">(919) 704-2918</a>
         <a href="mailto:rrcsllc@outlook.com">rrcsllc@outlook.com</a>
-        <p style="font-size:.9rem;margin-top:.6rem;color:#7d93a0">Mon–Sat 8AM–7PM<br>Sun Closed</p>
+        <p style="font-size:.9rem;margin-top:.6rem;color:#7d9a8a">Mon–Sat 8AM–7PM<br>Sun Closed</p>
       </div>
     </div>
     <div class="copyright">
-      <span>© <span id="yr"></span> Reggie's Reliable Cleaning Service LLC. All rights reserved.</span>
+      <span>© <span id="yr"></span> Reggie's Reliable Cleaning Service LLC. All rights reserved. · Site by <a href="https://www.neuse-tech.com/" target="_blank" rel="noopener">Neuse Tech LLC</a></span>
       <span>Commercial cleaning only · Raleigh · Durham · Goldsboro · Kinston</span>
     </div>
   </div>
